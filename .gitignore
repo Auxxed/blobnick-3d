@@ -1,0 +1,32 @@
+# Blender autosave backups
+*.blend1
+*.blend2
+*.blend@
+/tmp/
+
+# Python / Node
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Tooling
+.claude/
+logs/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor backups
+*~
+*.swp
+*.swo
+.*.swp
+*.bak
+*.orig
+.idea/
+.vscode/
