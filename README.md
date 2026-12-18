@@ -27,3 +27,7 @@ Stylized original 3D character model created in Blender and exported as glTF Bin
 At 189,000 triangles it suits close-up renders and web viewers. For a game, add a Decimate modifier in Blender before you export.
 
 To look at it without installing anything, drag `blobnick.glb` onto [gltf-viewer.donmccurdy.com](https://gltf-viewer.donmccurdy.com/). In Blender, open `blobnick.blend`, or use **File → Import → glTF 2.0** on the `.glb`.
+
+## License
+
+The model and the renders are © 2026 Auxxed, under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0): use, change and share them, also commercially, as long as you credit "Blobnick by Auxxed". The full text is in [LICENSE](LICENSE).
